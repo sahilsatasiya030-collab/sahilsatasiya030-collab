@@ -1,16 +1,84 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sahilsatasiya030-collab/sahilsatasiya030-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Sahil Satasiya
 
-Here are some ideas to get you started:
+### 🎓 B.Sc. IT Student | 💻 Aspiring Developer | 🎨 Graphic Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;B.Sc.+IT+Student;Learning+Web+Development;Graphic+Designer;Always+Learning+Something+New" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Sc. IT Semester 3 Student
+- 💻 Passionate about Programming
+- 🎨 Graphic & Logo Designer
+- 🚀 Learning Web Development
+- 📱 Interested in UI/UX Design
+- 🌱 Always Learning New Technologies
+
+---
+
+## 🛠 Skills
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,c,cpp,linux,mysql,git,github,vscode"/>
+
+</p>
+
+---
+
+## 📚 Currently Learning
+
+✅ HTML
+
+✅ CSS
+
+✅ C Programming
+
+✅ SQL & DBMS
+
+✅ Linux
+
+✅ Git & GitHub
+
+---
+
+## 🏆 Achievements
+
+🏅 Built multiple Logo Designs
+
+🏅 Created Social Media Designs
+
+🏅 Learning Programming Consistently
+
+🏅 Building Personal Portfolio
+
+🏅 Working on Creative Design Projects
+
+---
+
+## 🎯 Goals
+
+✔ Become a Full Stack Developer
+
+✔ Build Amazing Projects
+
+✔ Master UI/UX Design
+
+✔ Contribute to Open Source
+
+✔ Keep Learning Every Day
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+"Code • Create • Learn • Repeat"
+
+</div>
